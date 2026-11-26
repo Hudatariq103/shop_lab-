@@ -1,0 +1,5 @@
+cmake_minimum_required(VERSION 3.13)
+add_executable(${BINARY_NAME} main.cc)
+apply_standard_settings(${BINARY_NAME})
+target_link_libraries(${BINARY_NAME} PRIVATE flutter)
+add_dependencies(${BINARY_NAME} flutter_assemble)

@@ -1,0 +1,10 @@
+{
+  "name": "Shop Lab",
+  "short_name": "Shop Lab",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#F6F8F7",
+  "theme_color": "#268675",
+  "description": "A simple Flutter shopping cart app.",
+  "orientation": "portrait"
+}
